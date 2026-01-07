@@ -1,0 +1,22 @@
+const questions = [
+  { question: "Water freezes at?", options: ["0°C","50°C","100°C","10°C"], answer: "0°C" },
+  { question: "Sun is a?", options: ["Planet","Star","Moon","Asteroid"], answer: "Star" },
+  { question: "Humans breathe?", options: ["Oxygen","Carbon","Nitrogen","Hydrogen"], answer: "Oxygen" },
+  { question: "Plants use?", options: ["Oxygen","Carbon Dioxide","Nitrogen","Helium"], answer: "Carbon Dioxide" },
+  { question: "Largest organ?", options: ["Heart","Brain","Skin","Liver"], answer: "Skin" },
+  { question: "Earth revolves around?", options: ["Moon","Sun","Mars","Venus"], answer: "Sun" },
+  { question: "Boiling point of water?", options: ["50°C","90°C","100°C","120°C"], answer: "100°C" },
+  { question: "Which pumps blood?", options: ["Lungs","Heart","Brain","Kidney"], answer: "Heart" },
+  { question: "Vitamin from sunlight?", options: ["A","B","C","D"], answer: "D" },
+  { question: "Which is gas?", options: ["Water","Oxygen","Iron","Stone"], answer: "Oxygen" },
+  { question: "Which is liquid?", options: ["Ice","Water","Steam","Stone"], answer: "Water" },
+  { question: "Which is solid?", options: ["Air","Steam","Stone","Smoke"], answer: "Stone" },
+  { question: "Sense organ for hearing?", options: ["Eye","Nose","Ear","Skin"], answer: "Ear" },
+  { question: "Which helps us see?", options: ["Ear","Eye","Nose","Tongue"], answer: "Eye" },
+  { question: "Which is planet?", options: ["Sun","Moon","Mars","Star"], answer: "Mars" },
+  { question: "Which gives energy?", options: ["Food","Water","Air","Soil"], answer: "Food" },
+  { question: "Which is living?", options: ["Stone","Plant","Water","Table"], answer: "Plant" },
+  { question: "Which floats in air?", options: ["Feather","Stone","Iron","Wood"], answer: "Feather" },
+  { question: "Which melts on heating?", options: ["Ice","Stone","Iron","Brick"], answer: "Ice" },
+  { question: "Which is non-living?", options: ["Dog","Tree","Car","Human"], answer: "Car" }
+];

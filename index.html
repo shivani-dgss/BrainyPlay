@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrainyPlay - Learn Smarter, Play Harder!</title>
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+
+  <!-- 🌟 NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="images/logo.png" alt="BrainyPlay Logo">
+      <h1>BrainyPlay</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="leaderboard.html">Leaderboard</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 🧠 HERO SECTION -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Learn Smarter, <br> Play Harder with <span>BrainyPlay</span></h2>
+      <p>Challenge your mind with fun quizzes, track your progress, and rise to the top of the leaderboard. Education meets excitement here!</p>
+<button class="btn" onclick="showSubjects()">Start Quiz</button>
+
+    </div>
+
+    <div class="hero-img">
+      <img src="images/img-index/genius.png" alt="learning Illustration">
+    </div>
+  </section>
+
+    <!-- 📚 QUIZ CATEGORIES -->
+  <section class="categories-section">
+    <h2>Explore Quiz Categories</h2>
+    <div class="categories">
+      <div class="card" data-subject="math">
+        <img src="images/icons/math-icon.png" alt="Math Quiz">
+        <h3>Math</h3>
+      </div>
+      <div class="card" data-subject="gk">
+        <img src="images/icons/gk-icon.png" alt="GK Quiz">
+        <h3>General Knowledge</h3>
+      </div>
+      <div class="card" data-subject="logic">
+        <img src="images/icons/logic-icon.png" alt="Logic Quiz">
+        <h3>Logic</h3>
+      </div>
+      <div class="card" data-subject="science">
+        <img src="images/icons/science-icon.png" alt="Science Quiz">
+        <h3>Science</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🌈 FOOTER -->
+  <footer>
+    <p>© 2025 <span>BrainyPlay</span>. All rights reserved. | Designed by Shivani.</p>
+  </footer>
+
+  <!-- 🧩 JAVASCRIPT: Subject Click Handling -->
+  
+    <script>
+  function showSubjects() {
+    document.querySelector('.categories-section')
+      .scrollIntoView({ behavior: 'smooth' });
+  }
+
+  const cards = document.querySelectorAll('.card');
+
+  cards.forEach(card => {
+    card.addEventListener('click', () => {
+      const subject = card.getAttribute('data-subject');
+      window.location.href = `quiz.html?subject=${subject}`;
+    });
+  });
+      
+
+</script>
+ 
+</body>
+</html>

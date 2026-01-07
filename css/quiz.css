@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f8ff;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #0b5ed7;
+  color: white;
+  padding: 10px 30px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 40px;
+  margin-right: 10px;
+}
+
+/* QUIZ AREA */
+.quiz-container {
+  text-align: center;
+  padding: 40px;
+}
+
+.card-box {
+  background: white;
+  padding: 30px;
+  max-width: 400px;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #0b5ed7;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.option-btn {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  background: #e7efff;
+  color: #000;
+}
+
+.option-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 6px;
+  background: #eaf1ff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.option-btn:hover {
+  background: #d0e0ff;
+}
+
+.option-btn.correct {
+  background-color: #28a745 !important;
+  color: white;
+}
+
+.option-btn.wrong {
+  background-color: #dc3545 !important;
+  color: white;
+}
+
+.option-btn:disabled {
+  cursor: not-allowed;
+}

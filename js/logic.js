@@ -1,0 +1,22 @@
+const questions = [
+  { question: "2, 4, 6, ?", options: ["7","8","9","10"], answer: "8" },
+  { question: "Odd one out: Apple, Banana, Mango, Carrot", options: ["Apple","Banana","Mango","Carrot"], answer: "Carrot" },
+  { question: "Day after Friday?", options: ["Thursday","Saturday","Sunday","Monday"], answer: "Saturday" },
+  { question: "Opposite of Big?", options: ["Large","Huge","Small","Tall"], answer: "Small" },
+  { question: "5,10,15,?", options: ["18","20","25","30"], answer: "20" },
+  { question: "Which comes first?", options: ["C","D","A","B"], answer: "A" },
+  { question: "Find missing: 1,3,5,?", options: ["6","7","8","9"], answer: "7" },
+  { question: "Opposite of Hot?", options: ["Warm","Cool","Cold","Heat"], answer: "Cold" },
+  { question: "Which is not a shape?", options: ["Circle","Square","Triangle","Apple"], answer: "Apple" },
+  { question: "2×2 = ?", options: ["2","3","4","5"], answer: "4" },
+  { question: "If 1=3, 2=5 then 3=?", options: ["6","7","8","9"], answer: "7" },
+  { question: "Which is animal?", options: ["Chair","Dog","Pen","Book"], answer: "Dog" },
+  { question: "Find odd: Red, Blue, Green, Apple", options: ["Red","Blue","Green","Apple"], answer: "Apple" },
+  { question: "Before March?", options: ["January","February","April","May"], answer: "February" },
+  { question: "Even number?", options: ["3","5","7","8"], answer: "8" },
+  { question: "Which is fruit?", options: ["Potato","Tomato","Onion","Carrot"], answer: "Tomato" },
+  { question: "After 99?", options: ["98","100","101","102"], answer: "100" },
+  { question: "Which is bigger?", options: ["Ant","Elephant","Cat","Dog"], answer: "Elephant" },
+  { question: "Morning opposite?", options: ["Day","Night","Evening","Noon"], answer: "Night" },
+  { question: "Which flies?", options: ["Car","Bird","Bus","Train"], answer: "Bird" }
+];

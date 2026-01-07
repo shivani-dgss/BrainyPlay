@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BrainyPlay Quiz</title>
+  <link rel="stylesheet" href="css/index.css"> <!-- Navbar style -->
+  <link rel="stylesheet" href="css/quiz.css">  <!-- Quiz card style -->
+  <link rel="icon" href="images/logo.png">
+</head>
+<body>
+
+<!-- 🌟 NAVBAR (IDENTICAL TO INDEX) -->
+<header class="navbar">
+  <div class="logo">
+    <img src="images/logo.png" alt="BrainyPlay Logo">
+    <h1>BrainyPlay</h1>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="quiz.html" class="active">Quiz</a></li>
+      <li><a href="leaderboard.html">Leaderboard</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="signup.html">Sign Up</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- 🧠 QUIZ SECTION -->
+<section class="quiz-container">
+  <h2 id="subjectTitle"></h2>
+
+  <!-- NAME INPUT BOX -->
+  <div id="nameBox" class="card-box">
+    <input type="text" id="username" placeholder="Enter your name">
+    <button onclick="startQuiz()">Start Quiz</button>
+  </div>
+
+  <!-- QUIZ BOX -->
+  <div id="quizBox" class="card-box" style="display:none;">
+    <h3 id="question"></h3>
+    <div id="options"></div>
+    <button onclick="nextQuestion()">Next</button>
+  </div>
+</section>
+
+<!-- 🔴 LOAD SUBJECT JS FIRST, THEN QUIZ LOGIC -->
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const subject = params.get("subject");
+
+  document.getElementById("subjectTitle").innerText =
+    subject ? subject.toUpperCase() + " Quiz" : "Quiz";
+
+  const subjectScript = document.createElement("script");
+  subjectScript.src = `js/${subject}.js`;
+
+  subjectScript.onload = () => {
+    const quizScript = document.createElement("script");
+    quizScript.src = "js/quiz.js";
+    document.body.appendChild(quizScript);
+  };
+
+  document.body.appendChild(subjectScript);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+const questions = [
+  { question: "Capital of India?", options: ["Delhi","Mumbai","Chennai","Kolkata"], answer: "Delhi" },
+  { question: "National Animal of India?", options: ["Lion","Tiger","Elephant","Horse"], answer: "Tiger" },
+  { question: "National Bird of India?", options: ["Crow","Peacock","Sparrow","Eagle"], answer: "Peacock" },
+  { question: "How many days in a week?", options: ["5","6","7","8"], answer: "7" },
+  { question: "How many months in a year?", options: ["10","11","12","13"], answer: "12" },
+  { question: "Largest ocean?", options: ["Indian","Pacific","Atlantic","Arctic"], answer: "Pacific" },
+  { question: "Father of Nation?", options: ["Nehru","Gandhi","Bose","Patel"], answer: "Gandhi" },
+  { question: "National Flower?", options: ["Rose","Lotus","Lily","Sunflower"], answer: "Lotus" },
+  { question: "Currency of India?", options: ["Dollar","Euro","Rupee","Yen"], answer: "Rupee" },
+  { question: "Red Planet?", options: ["Earth","Mars","Venus","Jupiter"], answer: "Mars" },
+  { question: "Largest continent?", options: ["Africa","Asia","Europe","Australia"], answer: "Asia" },
+  { question: "National Tree?", options: ["Banyan","Neem","Peepal","Mango"], answer: "Banyan" },
+  { question: "Prime Minister of India?", options: ["Modi","Rahul","Amit","Yogi"], answer: "Modi" },
+  { question: "Which is a festival?", options: ["Diwali","Monday","January","Table"], answer: "Diwali" },
+  { question: "How many colors in rainbow?", options: ["5","6","7","8"], answer: "7" },
+  { question: "India Independence year?", options: ["1945","1946","1947","1948"], answer: "1947" },
+  { question: "National Sport (officially none, common answer)?", options: ["Cricket","Hockey","Football","Kabaddi"], answer: "Hockey" },
+  { question: "Largest country?", options: ["India","USA","Russia","China"], answer: "Russia" },
+  { question: "Smallest continent?", options: ["Europe","Australia","Asia","Africa"], answer: "Australia" },
+  { question: "Which is a river?", options: ["Ganga","Everest","Sahara","Pacific"], answer: "Ganga" }
+];

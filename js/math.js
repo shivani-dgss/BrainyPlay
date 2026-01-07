@@ -1,0 +1,22 @@
+const questions = [
+  { question: "2 + 3 = ?", options: ["4","5","6","7"], answer: "5" },
+  { question: "10 × 2 = ?", options: ["10","15","20","25"], answer: "20" },
+  { question: "15 − 7 = ?", options: ["6","7","8","9"], answer: "8" },
+  { question: "20 ÷ 4 = ?", options: ["4","5","6","7"], answer: "5" },
+  { question: "5 × 5 = ?", options: ["20","25","30","35"], answer: "25" },
+  { question: "9 + 6 = ?", options: ["14","15","16","17"], answer: "15" },
+  { question: "18 − 9 = ?", options: ["7","8","9","10"], answer: "9" },
+  { question: "6 × 3 = ?", options: ["12","15","18","21"], answer: "18" },
+  { question: "16 ÷ 2 = ?", options: ["6","7","8","9"], answer: "8" },
+  { question: "7 + 8 = ?", options: ["13","14","15","16"], answer: "15" },
+  { question: "Square of 4?", options: ["8","12","16","20"], answer: "16" },
+  { question: "Cube of 2?", options: ["4","6","8","10"], answer: "8" },
+  { question: "12 × 1 = ?", options: ["0","1","12","21"], answer: "12" },
+  { question: "14 − 6 = ?", options: ["6","7","8","9"], answer: "8" },
+  { question: "30 ÷ 5 = ?", options: ["5","6","7","8"], answer: "6" },
+  { question: "11 + 9 = ?", options: ["18","19","20","21"], answer: "20" },
+  { question: "8 × 4 = ?", options: ["24","28","32","36"], answer: "32" },
+  { question: "50 − 25 = ?", options: ["20","25","30","35"], answer: "25" },
+  { question: "100 ÷ 10 = ?", options: ["5","10","15","20"], answer: "10" },
+  { question: "6 + 6 = ?", options: ["10","11","12","13"], answer: "12" }
+];
